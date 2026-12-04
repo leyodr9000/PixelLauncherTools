@@ -1,0 +1,16 @@
+Pixel Launcher Tools
+
+Pixel Launcher motion code is derived from Pixel Motion Suite by PoweredBySaintDiana,
+release v2.3.18, commit 34888a070f6686119500b5b4b0025a81020ce072.
+https://github.com/PoweredBySaintDiana/PixelMotionSuite/tree/34888a070f6686119500b5b4b0025a81020ce072
+The launcher hooks were ported to libxposed API 102. The Recents taskbar adapts
+prediction binding, Quickstep state observation and drag-layer touch routing.
+The upstream project code is licensed under Apache License 2.0.
+
+The Compose settings components, theme and system palette adapt NativeComplements
+by AIXINJUELUOAI and contributors, commit fafb4eee309de5d5fdd933d911bba28ad7aa59e5.
+https://github.com/AIXINJUELUOAI/NativeComplements/tree/fafb4eee309de5d5fdd933d911bba28ad7aa59e5
+The upstream project code is licensed under Apache License 2.0.
+
+libxposed API 102.0.0 is a compile-only dependency under Apache License 2.0.
+https://github.com/libxposed/api

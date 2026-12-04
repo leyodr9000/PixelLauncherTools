@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Pixel 任务栏与 Dock</string>
+    <string name="app_description">独立配置 Pixel Launcher 的最近任务栏和桌面 Dock 搜索框</string>
+    <style name="LauncherToolsTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@color/launcher_tools_surface</item>
+    </style>
+    <item name="launcher_tools_surface" type="color">@android:color/system_surface_light</item>
+</resources>

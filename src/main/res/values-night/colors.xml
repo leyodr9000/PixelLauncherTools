@@ -1,0 +1,3 @@
+<resources>
+    <item name="launcher_tools_surface" type="color">@android:color/system_surface_dark</item>
+</resources>
